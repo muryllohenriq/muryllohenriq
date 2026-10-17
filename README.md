@@ -3,7 +3,7 @@
 
 - 📫 How to reach me **muryllohenrique693@gmail.com**
 
-- ⚡ Fun fact **i love music and cinema**
+- ⚡ Fun fact **i love music, cinema and photography**
 
 ## Languages and tools:
 ![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,sass,tailwind,bootstrap,figma,git,postman,linux,aws,docker&theme=light)
