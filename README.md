@@ -28,4 +28,14 @@
     height="175"
     align="right"
   />
+  <table>
+  <tr>
+    <td valign="top">
+      <img src="./metrics/spotify.svg" />
+    </td>
+    <td valign="top">
+      <img src="./metrics/steam.svg" />
+    </td>
+  </tr>
+</table>
 </div>
